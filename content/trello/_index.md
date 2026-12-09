@@ -14,7 +14,7 @@ synced_at: 2026-12-09
 
 | 日期 | 事项 | 线 |
 |---|---|---|
-| 2026-12-09 | [【PS5】Farming Simulator 28（2027年10月29日）](https://trello.com/c/ykfZkcqd) | 【Giants】 |
+| 2027-01-29 | [【PS5】Farming Simulator 28（2027年10月29日）](https://trello.com/c/ykfZkcqd) | 【Giants】 |
 | 2027-04-27 | [【PS5/NS2】Project Tricycle（2027年4月27日発売）](https://trello.com/c/F8BwasZL) | 【ワーナーブラザーズ】 |
 | 2027-06-30 | [WB過去タイトルの発売停止](https://trello.com/c/TCL2gyZX) | 【ワーナーブラザーズ】 |
 
@@ -22,7 +22,7 @@ synced_at: 2026-12-09
 
 - [[Trello/【新規開拓】|【新規開拓】]] — 6 项
 - [[Trello/【ワーナーブラザーズ】|【ワーナーブラザーズ】]] — 4 项（下一节点 2027-04-27）
-- [[Trello/【Giants】|【Giants】]] — 2 项（下一节点 2026-12-09）
+- [[Trello/【Giants】|【Giants】]] — 2 项（下一节点 2027-01-29）
 - [[Trello/【NADA】|【NADA】]] — 1 项
 - [[Trello/【Tencent】|【Tencent】]] — 1 项
 - [[Trello/目標設定|目標設定]] — 1 项
