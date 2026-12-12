@@ -2,13 +2,13 @@
 title: Trello 总览
 source: trello
 open_total: 25
-synced_at: 2026-12-12
+synced_at: 2026-12-13
 ---
 
 
 # Trello 总览
 
-未完成合计 **25** 项 · 同步于 2026-12-12
+未完成合计 **25** 项 · 同步于 2026-12-13
 
 ## 近期节点
 
@@ -23,17 +23,17 @@ synced_at: 2026-12-12
 - [[Trello/【新規開拓】|【新規開拓】]] — 6 项
 - [[Trello/【ワーナーブラザーズ】|【ワーナーブラザーズ】]] — 4 项（下一节点 2027-04-27）
 - [[Trello/【Giants】|【Giants】]] — 2 项（下一节点 2027-01-29）
-- [[Trello/【NADA】|【NADA】]] — 1 项
-- [[Trello/【Tencent】|【Tencent】]] — 1 项
+- [[Trello/【NADA】|【NADA】]] — 1 项（⚠️ 61 天无动静）
+- [[Trello/【Tencent】|【Tencent】]] — 1 项（⚠️ 61 天无动静）
 - [[Trello/目標設定|目標設定]] — 1 项
 - [[Trello/【GSC】S.T.A.L.K.E.R2PS5|【GSC】S.T.A.L.K.E.R2/PS5]] — 0 项
 - [[Trello/【レイニーフロッグ】|【レイニーフロッグ】]] — 0 项
 
 ## 生活
 
-- [[Trello/玄学命格需要去改善的|玄学/命格需要去改善的]] — 5 项（⚠️ 117 天无动静）
+- [[Trello/玄学命格需要去改善的|玄学/命格需要去改善的]] — 5 项（⚠️ 118 天无动静）
 
 ## TODO
 
-- [[Trello/To-Do|To-Do]] — 3 项（⚠️ 906 天无动静）
-- [[Trello/Doing|Doing]] — 2 项（⚠️ 906 天无动静）
+- [[Trello/To-Do|To-Do]] — 3 项（⚠️ 907 天无动静）
+- [[Trello/Doing|Doing]] — 2 项（⚠️ 907 天无动静）
